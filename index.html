@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranit Tanaji Kokare | Computer Engineering Student &amp; AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Pranit Tanaji Kokare — Computer Engineering student, web developer, and AI/ML enthusiast from Maharashtra, India.">
+  <meta name="keywords" content="Pranit Kokare, Portfolio, Computer Engineering, Web Developer, AI, Machine Learning">
+  <meta name="author" content="Pranit Tanaji Kokare">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Pranit Tanaji Kokare | Portfolio">
+  <meta property="og:description" content="Computer Engineering Student | Web Developer | AI Enthusiast">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-bracket">&lt;</span>
+      <span class="loader-name">PTK</span>
+      <span class="loader-bracket">/&gt;</span>
+    </div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- ===================== SCROLL PROGRESS ===================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== CURSOR GLOW ===================== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===================== BACKGROUND LAYERS ===================== -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-box">KP</span>
+        <span class="logo-name">Pranit<span class="logo-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#internship" class="nav-link" data-section="internship">Internship</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+          <i class="fa-solid fa-sun sun-icon"></i>
+          <i class="fa-solid fa-moon moon-icon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-shapes" aria-hidden="true">
+      <div class="bokeh bokeh-1"></div>
+      <div class="bokeh bokeh-2"></div>
+      <div class="bokeh bokeh-3"></div>
+      <div class="bokeh bokeh-4"></div>
+      <div class="bokeh bokeh-5"></div>
+      <div class="bokeh bokeh-6"></div>
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-badge"><i class="fa-solid fa-bolt"></i> Available for Internships</span>
+
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-title">
+        <span class="title-line title-white">Kokare Pranit</span>
+        <span class="title-line title-cyan">Tanaji</span>
+      </h1>
+
+      <h2 class="hero-role">Computer Engineering Student</h2>
+
+      <div class="hero-typed-wrap">
+        <i class="fa-solid fa-chevron-right typed-arrow"></i>
+        <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+      </div>
+
+      <p class="hero-tagline">Building intelligent software solutions with Artificial Intelligence and modern web technologies.</p>
+
+      <div class="hero-actions">
+        <a href="Resume/resume.pdf" download class="btn btn-primary ripple">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#projects" class="btn btn-outline ripple">
+          View Projects <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost ripple">
+          Contact Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:pranitkokare219@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ===================== INTERNSHIP ===================== -->
+  <section class="section" id="internship">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Open to opportunities</span>
+        <h2 class="section-title">Internship</h2>
+      </div>
+
+      <div class="glass-card internship-panel reveal">
+        <div class="internship-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="internship-text">
+          <h3>Currently available for internships</h3>
+          <p>Looking for opportunities in Web Development, Machine Learning, and AI-driven software projects where I can contribute, learn from real-world systems, and grow as an engineer.</p>
+          <div class="internship-tags">
+            <span>Web Development</span>
+            <span>Machine Learning</span>
+            <span>Artificial Intelligence</span>
+            <span>Full-Stack Projects</span>
+          </div>
+        </div>
+        <a href="mailto:pranitkokare219@gmail.com" class="btn btn-primary ripple">
+          <i class="fa-solid fa-paper-plane"></i> Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a Computer Engineering student from Maharashtra, India, driven by a simple idea:
+            software should solve real problems well. Most of my time goes into building
+            <strong>AI-powered applications</strong>, modern websites, and dependable software solutions —
+            and figuring out how each of those pieces fit together.
+          </p>
+          <p>
+            My curiosity keeps circling back to <strong>Machine Learning</strong> and
+            <strong>Artificial Intelligence</strong>, but I care just as much about
+            <strong>Full-Stack Development</strong> — the craft of turning a model or an idea into
+            something people can actually use. I learn by building, breaking things, and building again.
+          </p>
+          <p>
+            Outside of code, I try to bring the same mindset to everything else: clear communication,
+            steady teamwork, and a habit of treating every project as a chance to learn something new.
+          </p>
+
+          <div class="about-tags">
+            <span class="tag"><i class="fa-solid fa-code"></i> Software Development</span>
+            <span class="tag"><i class="fa-solid fa-brain"></i> Artificial Intelligence</span>
+            <span class="tag"><i class="fa-solid fa-robot"></i> Machine Learning</span>
+            <span class="tag"><i class="fa-solid fa-globe"></i> Web Development</span>
+            <span class="tag"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+            <span class="tag"><i class="fa-solid fa-users"></i> Leadership</span>
+            <span class="tag"><i class="fa-solid fa-people-group"></i> Teamwork</span>
+            <span class="tag"><i class="fa-solid fa-graduation-cap"></i> Continuous Learning</span>
+            <span class="tag"><i class="fa-solid fa-lightbulb"></i> Innovation</span>
+          </div>
+        </div>
+
+        <div class="about-panel reveal">
+          <div class="glass-card info-card">
+            <ul class="info-list">
+              <li><i class="fa-solid fa-user"></i><span><strong>Name</strong>Pranit Tanaji Kokare</span></li>
+              <li><i class="fa-solid fa-laptop-code"></i><span><strong>Role</strong>Computer Engineering Student</span></li>
+              <li><i class="fa-solid fa-location-dot"></i><span><strong>Location</strong>Maharashtra, India</span></li>
+              <li><i class="fa-solid fa-envelope"></i><span><strong>Email</strong>pranitkokare219@gmail.com</span></li>
+              <li><i class="fa-solid fa-phone"></i><span><strong>Phone</strong>+91 7499837767</span></li>
+            </ul>
+          </div>
+
+          <div class="achievements-mini">
+            <div class="glass-card counter-card">
+              <span class="counter" data-target="10">0</span><span class="counter-plus">+</span>
+              <p>Academic Projects</p>
+            </div>
+            <div class="glass-card counter-card">
+              <span class="counter" data-target="5">0</span><span class="counter-plus">+</span>
+              <p>Languages Learned</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section" id="education">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Academic path</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-track"></div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <h3>Computer Engineering</h3>
+            <p class="timeline-meta"><i class="fa-solid fa-graduation-cap"></i> Undergraduate Program</p>
+            <p>
+              Currently pursuing a degree in Computer Engineering, building a strong base across
+              core computing subjects while working on independent AI and web projects alongside coursework.
+            </p>
+            <div class="subject-chips">
+              <span>Data Structures</span>
+              <span>Algorithms</span>
+              <span>DBMS</span>
+              <span>Operating Systems</span>
+              <span>Computer Networks</span>
+              <span>Software Engineering</span>
+              <span>Artificial Intelligence</span>
+              <span>Machine Learning</span>
+              <span>Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">What I work with</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Programming Languages</h3>
+          <div class="skill-pills">
+            <span>C</span><span>C++</span><span>Java</span><span>Python</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-display"></i></div>
+          <h3>Frontend</h3>
+          <div class="skill-pills">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+          <h3>Backend</h3>
+          <div class="skill-pills">
+            <span>Node.js</span><span>Express.js</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>Database</h3>
+          <div class="skill-pills">
+            <span>MySQL</span><span>MongoDB</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>AI / ML</h3>
+          <div class="skill-pills">
+            <span>Machine Learning</span><span>Deep Learning</span><span>CNN</span><span>LLM</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-toolbox"></i></div>
+          <h3>Tools</h3>
+          <div class="skill-pills">
+            <span>Git</span><span>GitHub</span><span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3>Soft Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar"><span>Leadership</span><div class="bar-track"><div class="bar-fill" data-fill="88"></div></div></div>
+            <div class="skill-bar"><span>Communication</span><div class="bar-track"><div class="bar-fill" data-fill="90"></div></div></div>
+            <div class="skill-bar"><span>Teamwork</span><div class="bar-track"><div class="bar-fill" data-fill="92"></div></div></div>
+            <div class="skill-bar"><span>Critical Thinking</span><div class="bar-track"><div class="bar-fill" data-fill="87"></div></div></div>
+            <div class="skill-bar"><span>Time Management</span><div class="bar-track"><div class="bar-fill" data-fill="85"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Selected work</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-microscope"></i></div>
+          <h3>Breast Cancer Detection using LLM</h3>
+          <p>An AI-based breast cancer detection system using Large Language Models and machine learning techniques to assist medical diagnosis and improve prediction accuracy.</p>
+          <div class="project-tech">
+            <span>Python</span><span>LLM</span><span>Machine Learning</span><span>AI</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-sm-outline" onclick="return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+          </div>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <h3>Fake News Detection System</h3>
+          <p>A machine learning model that identifies fake news articles using Natural Language Processing, text preprocessing, and classification algorithms.</p>
+          <div class="project-tech">
+            <span>Python</span><span>NLP</span><span>Machine Learning</span><span>Scikit-learn</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-sm-outline" onclick="return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+          </div>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A fully responsive, animated personal portfolio showcasing skills, projects, education, and achievements — built with HTML, CSS, and JavaScript.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3>Student Management System</h3>
+          <p>A student management application to manage student records, attendance, and academic information with a clean user interface.</p>
+          <div class="project-tech">
+            <span>Java</span><span>MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-cloud-sun"></i></div>
+          <h3>Weather Forecast Web App</h3>
+          <p>A responsive weather application that displays real-time weather information for any location using a weather API.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Weather API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-icon"><i class="fa-solid fa-list-check"></i></div>
+          <h3>To-Do List Application</h3>
+          <p>An interactive task management application featuring add, edit, delete, and local storage functionality.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section class="section" id="certifications">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Verified learning</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="glass-card cert-card reveal">
+          <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Machine Learning Fundamentals</h3>
+          <p>Core concepts of supervised and unsupervised learning, model evaluation, and applied ML workflows.</p>
+        </div>
+        <div class="glass-card cert-card reveal">
+          <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Python for Data Science</h3>
+          <p>Hands-on data analysis, visualization, and scripting using Python's data science ecosystem.</p>
+        </div>
+        <div class="glass-card cert-card reveal">
+          <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Full-Stack Web Development</h3>
+          <p>End-to-end web development covering frontend fundamentals, backend basics, and databases.</p>
+        </div>
+        <div class="glass-card cert-card reveal">
+          <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Deep Learning &amp; Neural Networks</h3>
+          <p>Foundations of neural networks, CNNs, and practical deep learning model building.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section class="section" id="achievements">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">By the numbers</span>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+
+      <div class="achieve-grid">
+        <div class="glass-card achieve-card reveal">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span class="counter" data-target="12">0</span><span class="counter-plus">+</span>
+          <p>Academic Projects Completed</p>
+        </div>
+        <div class="glass-card achieve-card reveal">
+          <i class="fa-solid fa-code"></i>
+          <span class="counter" data-target="5">0</span>
+          <p>Programming Languages Learned</p>
+        </div>
+        <div class="glass-card achieve-card reveal">
+          <i class="fa-solid fa-robot"></i>
+          <span class="counter" data-target="6">0</span><span class="counter-plus">+</span>
+          <p>AI &amp; ML Projects</p>
+        </div>
+        <div class="glass-card achieve-card reveal">
+          <i class="fa-brands fa-github"></i>
+          <span class="counter" data-target="150">0</span><span class="counter-plus">+</span>
+          <p>GitHub Contributions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESUME ===================== -->
+  <section class="section" id="resume">
+    <div class="section-container">
+      <div class="glass-card resume-panel reveal">
+        <div class="resume-text">
+          <span class="section-eyebrow">One page, full story</span>
+          <h2 class="section-title">Resume</h2>
+          <p>Grab a copy of my resume for a complete look at my education, skills, and project experience.</p>
+          <a href="Resume/resume.pdf" download class="btn btn-primary ripple">
+            <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+          </a>
+        </div>
+        <div class="resume-visual" aria-hidden="true">
+          <i class="fa-solid fa-file-pdf"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="section-container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Let's talk</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:pranitkokare219@gmail.com" class="glass-card contact-card reveal">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email</h3>
+          <p>pranitkokare219@gmail.com</p>
+        </a>
+        <a href="tel:+917499837767" class="glass-card contact-card reveal">
+          <i class="fa-solid fa-phone"></i>
+          <h3>Phone</h3>
+          <p>+91 7499837767</p>
+        </a>
+        <div class="glass-card contact-card reveal">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Location</h3>
+          <p>Maharashtra, India</p>
+        </div>
+      </div>
+
+      <div class="contact-cta reveal">
+        <p>Prefer a quick form instead? Reach out and I'll get back to you.</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5qheAEcMXEAGqD1y1ItiBGHGLKj-kzkT6d3WZqc8wXQ14cQ/viewform" target="_blank" rel="noopener" class="btn btn-primary ripple">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo"><span class="logo-bracket">&lt;</span>PTK<span class="logo-bracket">/&gt;</span></span>
+        <p>&copy; 2026 Pranit Tanaji Kokare. All rights reserved.</p>
+        <p class="footer-sub">Designed &amp; Developed by Pranit Tanaji Kokare</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:pranitkokare219@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+917499837767" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
